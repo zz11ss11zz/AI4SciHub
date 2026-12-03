@@ -95,16 +95,16 @@ AI4SCI 在中英文网站汇集论文、评测榜单和工具更新，面向材�
 
 理由可以具体到你的工作。例如：“我们用这个库做原子间势训练。它的 Release 会说明模型权重和 ASE 接口的兼容性，升级前需要核对。” 这样的背景有助于判断应该跟踪哪个入口、哪些更新值得报道。维护者会在原 Issue 记录核查结果，接入后补上网站入口。
 
-[home]: https://ai4scihot.8-220-189-127.sslip.io/ai4scihot?lang=zh
-[weekly]: https://ai4scihot.8-220-189-127.sslip.io/ai4scihot/weekly?lang=zh
-[mlff]: https://ai4scihot.8-220-189-127.sslip.io/ai4scihot/mlff?lang=zh
-[software]: https://ai4scihot.8-220-189-127.sslip.io/ai4scihot/software?lang=zh
-[repos]: https://ai4scihot.8-220-189-127.sslip.io/ai4scihot/software?lang=zh#repositories
-[groups]: https://ai4scihot.8-220-189-127.sslip.io/ai4scihot/groups?lang=zh
-[agents]: https://ai4scihot.8-220-189-127.sslip.io/ai4scihot/agent4science?lang=zh
-[starred]: https://ai4scihot.8-220-189-127.sslip.io/ai4scihot/starred?lang=zh
-[sources]: https://ai4scihot.8-220-189-127.sslip.io/ai4scihot/sources?lang=zh
+[home]: https://ai4scihub.com/?lang=zh
+[weekly]: https://ai4scihub.com/weekly?lang=zh
+[mlff]: https://ai4scihub.com/mlff?lang=zh
+[software]: https://ai4scihub.com/software?lang=zh
+[repos]: https://ai4scihub.com/software?lang=zh#repositories
+[groups]: https://ai4scihub.com/groups?lang=zh
+[agents]: https://ai4scihub.com/agent4science?lang=zh
+[starred]: https://ai4scihub.com/starred?lang=zh
+[sources]: https://ai4scihub.com/sources?lang=zh
 [suggest]: https://github.com/zz11ss11zz/AI4SCINEWS/issues/new?template=source.yml
-[english]: https://ai4scihot.8-220-189-127.sslip.io/ai4scihot?lang=en
-[enterprise]: https://ai4scihot.8-220-189-127.sslip.io/ai4scihot/enterprise?lang=zh
-[skills]: https://ai4scihot.8-220-189-127.sslip.io/ai4scihot/skills?lang=zh
+[english]: https://ai4scihub.com/?lang=en
+[enterprise]: https://ai4scihub.com/enterprise?lang=zh
+[skills]: https://ai4scihub.com/skills?lang=zh

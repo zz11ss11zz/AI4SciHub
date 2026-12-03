@@ -19,7 +19,7 @@
 
 AI4SCI curates research that uses AI or scientific computing in materials science, chemistry, medicine, condensed-matter physics, and related industrial applications. It also tracks benchmarks, software releases, and industry research. Follow the source links to the paper, benchmark, or official announcement.
 
-**[Open the English site][home] · [打开中文站](https://ai4scihot.8-220-189-127.sslip.io/ai4scihot?lang=zh) · [Suggest a source][suggest]**
+**[Open the English site][home] · [打开中文站](https://ai4scihub.com/?lang=zh) · [Suggest a source][suggest]**
 
 Use the site’s language switch to browse the same sections in English or Chinese. English paper pages show the author’s original abstract where available. The Chinese edition provides abstract translations and explains why papers are worth reading. Selected open-access papers also have reading guides.
 
@@ -82,16 +82,16 @@ Check the [live journal and conference directory][journals], the [software and r
 
 For example, “We use this library to train interatomic potentials. Its release notes tell us which model weights are compatible with the ASE interface, so we check them before upgrading.” This context helps maintainers know where to look and which changes matter. Maintainers record what they find in the original issue and add the site entry when the source is listed. See [About AI4SCI][about] for the editorial approach.
 
-[home]: https://ai4scihot.8-220-189-127.sslip.io/ai4scihot?lang=en
-[weekly]: https://ai4scihot.8-220-189-127.sslip.io/ai4scihot/weekly?lang=en
-[groups]: https://ai4scihot.8-220-189-127.sslip.io/ai4scihot/groups?lang=en
-[mlff]: https://ai4scihot.8-220-189-127.sslip.io/ai4scihot/mlff?lang=en
-[agents]: https://ai4scihot.8-220-189-127.sslip.io/ai4scihot/agent4science?lang=en
-[journals]: https://ai4scihot.8-220-189-127.sslip.io/ai4scihot/sources?lang=en
-[software]: https://ai4scihot.8-220-189-127.sslip.io/ai4scihot/software?lang=en
-[repositories]: https://ai4scihot.8-220-189-127.sslip.io/ai4scihot/software?lang=en#repositories
-[industry]: https://ai4scihot.8-220-189-127.sslip.io/ai4scihot/enterprise?lang=en
-[skills]: https://ai4scihot.8-220-189-127.sslip.io/ai4scihot/skills?lang=en
-[bookmarks]: https://ai4scihot.8-220-189-127.sslip.io/ai4scihot/starred?lang=en
-[about]: https://ai4scihot.8-220-189-127.sslip.io/ai4scihot/about?lang=en
+[home]: https://ai4scihub.com/?lang=en
+[weekly]: https://ai4scihub.com/weekly?lang=en
+[groups]: https://ai4scihub.com/groups?lang=en
+[mlff]: https://ai4scihub.com/mlff?lang=en
+[agents]: https://ai4scihub.com/agent4science?lang=en
+[journals]: https://ai4scihub.com/sources?lang=en
+[software]: https://ai4scihub.com/software?lang=en
+[repositories]: https://ai4scihub.com/software?lang=en#repositories
+[industry]: https://ai4scihub.com/enterprise?lang=en
+[skills]: https://ai4scihub.com/skills?lang=en
+[bookmarks]: https://ai4scihub.com/starred?lang=en
+[about]: https://ai4scihub.com/about?lang=en
 [suggest]: https://github.com/zz11ss11zz/AI4SCINEWS/issues/new?template=source.yml
