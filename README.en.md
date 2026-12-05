@@ -17,7 +17,7 @@
 
 # AI4SCI · Research intelligence for computational science and industrial simulation
 
-AI4SCI curates research that uses AI or scientific computing in materials science, chemistry, medicine, condensed-matter physics, and related industrial applications. It also tracks benchmarks, software releases, and industry research. Follow the source links to the paper, benchmark, or official announcement.
+AI4SciHub curates research that uses AI or scientific computing in materials science, chemistry, medicine, condensed-matter physics, and related industrial applications. It also tracks benchmarks, software releases, and industry research. Follow the source links to the paper, benchmark, or official announcement.
 
 **[Open the English site][home] · [打开中文站](https://ai4scihub.com/?lang=zh) · [Suggest a source][suggest]**
 
@@ -25,18 +25,19 @@ Use the site’s language switch to browse the same sections in English or Chine
 
 [![English AI4SCI feed showing date groups, filters, and paper cards](assets/feed-en.png)][home]
 
-*English desktop site, captured November 22, 2026.*
+*English research feed, captured December 5, 2026.*
 
 ## Explore AI4SCI
 
 | Section | What you can do |
 | --- | --- |
 | [Research feed][home] | Browse by original publication date and narrow the results by field, method, or keyword. |
-| [Weekly research digest][weekly] | Pick a week to catch up on selected research. |
+| [Reporting & opinion][magazine] | Filter news, features, and commentary by publication and follow links to the original articles. |
 | [Researchers & labs][groups] | Find groups by name, institution, or research area and open their homepages. |
-| [Machine-learning force fields][mlff] | Start with Matbench Discovery, browse source leaderboards for tasks such as stability, structure relaxation, dynamics, phonons, and thermal conductivity, or explore NIST CHIPS-FF. |
+| [Machine-learning force fields][mlff] | Start with Matbench Discovery, browse source leaderboards for tasks such as stability, structure relaxation, dynamics, phonons, and thermal conductivity, or open the NIST CHIPS-FF and MatCalc-Bench benchmarks. |
 | [Agent4Science][agents] | Explore agents, tools, and papers by research task, including experiment design and data analysis. |
-| [Journals & conferences][journals] | Browse journals and proceedings by publisher and find their official pages. |
+| [Journal tracker][journals] | Browse specialist AI for Science journals and journals grouped by publisher. |
+| [Conference tracker][conferences] | Browse events by month or follow the NeurIPS, AI4X, and AI4Mat series to their programmes and past editions. |
 | [Software][software] and [repositories][repositories] | Switch between the two directories to find projects such as VASP, LAMMPS, MOOSE, or FAIRChem, see when they were last checked, and follow official updates. |
 | [Industry tracker][industry] | Filter updates in materials, chemistry, and drug discovery by company or research task and follow the official evidence. |
 | [Skills tracker][skills] | Find research skills collections such as Academic Research Skills and Nature Skills, along with their official releases where available. |
@@ -46,7 +47,11 @@ Use the site’s language switch to browse the same sections in English or Chine
 
 ### Read a paper, from the research question to the original source
 
+For a worked example, open [Kirigami Auxetic Metamaterial Sheets Based on Archimedean Tilings][paper]. Its four author keywords are *auxeticity*, *kirigami*, *metamaterials*, and *tessellations*. The card gives these terms before the section explaining why the paper matters.
+
 Suppose you are looking at molecular simulation for drug delivery. Start in the [research feed][home] with the medicine and simulation filters. Open a paper and read the abstract to see what the authors simulated and what their results support. Follow the paper link to check the methods and conditions. If you want to discuss it at a lab meeting, [bookmark it][bookmarks]. Bookmarks are stored in the current browser.
+
+Advanced search lets you combine journal, research topic, and original publication date. Paper cards show author keywords when they can be verified against the paper or a matching DOI record.
 
 AI4SCI organizes research by original publication date. It uses the author’s abstract to check the subject, the AI or simulation methods used, and the main findings. Selected open-access papers also have full-text reading guides.
 
@@ -54,7 +59,7 @@ AI4SCI organizes research by original publication date. It uses the author’s a
 
 The [machine-learning force field page][mlff] opens with the overall Matbench Discovery leaderboard. If you care about structure relaxation or thermal conductivity, switch to the relevant task. To explore model size, open the Pareto frontier. It plots trainable parameter count against the Matbench composite performance score (CPS). The frontier helps identify which models lead on CPS at different parameter budgets.
 
-The page keeps the source rankings and links, including the separate NIST CHIPS-FF benchmarks. Follow those links to check the test set, metric, and model version before comparing scores.
+The page keeps the source rankings and links, including separate entries for NIST CHIPS-FF and MatCalc-Bench. Follow those links to check the test set, metric, and model version before comparing scores.
 
 [![English machine-learning force field leaderboard and task tabs](assets/mlff-en.png)][mlff]
 
@@ -64,11 +69,11 @@ In the [Software tab][software], look for VASP, Quantum ESPRESSO, or LAMMPS to s
 
 ## Which sources does AI4SCI track?
 
-The [source directory snapshot](SOURCES.md) lists **79 journal and conference sources, 23 scientific software projects, and 44 repositories** as checked on **November 10, 2026**. Use the live directories for the latest listings and updates.
+On December 5, 2026, the [About page][about] listed **167 tracked sources** across 83 journal and conference sources, 54 code repositories, 24 scientific software projects, and 6 research skill projects. Use the live directories for current listings. The [repository snapshot](SOURCES.md) preserves the November 10 list.
 
 | Type | Examples | Live directory |
 | --- | --- | --- |
-| Journals and conferences | Physical Review Letters, Materials Today Physics, NeurIPS proceedings | [Journals & conferences][journals] |
+| Journals and conferences | Physical Review Letters, Materials Today Physics, NeurIPS proceedings | [Journals][journals] · [Conferences][conferences] |
 | Scientific software | VASP, Quantum ESPRESSO, LAMMPS | [Software][software] |
 | Code repositories | MOOSE, FAIRChem, MatGL | [Repositories][repositories] |
 | Industry research | Google DeepMind, NVIDIA, Meta FAIR | [Industry tracker][industry] |
@@ -78,12 +83,11 @@ The [source directory snapshot](SOURCES.md) lists **79 journal and conference so
 
 ## Suggest a source
 
-Check the [live journal and conference directory][journals], the [software and repositories tracker][software], or the [source directory snapshot](SOURCES.md) before [submitting a suggestion][suggest]. Include the official link, a category, and why the source is worth following.
+Check the [journal directory][journals], [conference tracker][conferences], the [software and repositories tracker][software], or the [source directory snapshot](SOURCES.md) before [submitting a suggestion][suggest]. Include the official link, a category, and why the source is worth following.
 
-For example, “We use this library to train interatomic potentials. Its release notes tell us which model weights are compatible with the ASE interface, so we check them before upgrading.” This context helps maintainers know where to look and which changes matter. Maintainers record what they find in the original issue and add the site entry when the source is listed. See [About AI4SCI][about] for the editorial approach.
+For example, “We use this library to train interatomic potentials. Its release notes tell us which model weights are compatible with the ASE interface, so we check them before upgrading.” This context helps maintainers know where to look and which changes matter. To correct a paper entry or suggest a feature, use the [feedback page][feedback] to open a GitHub issue and include the relevant page link. See [About AI4SCI][about] for the editorial approach.
 
 [home]: https://ai4scihub.com/?lang=en
-[weekly]: https://ai4scihub.com/weekly?lang=en
 [groups]: https://ai4scihub.com/groups?lang=en
 [mlff]: https://ai4scihub.com/mlff?lang=en
 [agents]: https://ai4scihub.com/agent4science?lang=en
@@ -94,4 +98,8 @@ For example, “We use this library to train interatomic potentials. Its release
 [skills]: https://ai4scihub.com/skills?lang=en
 [bookmarks]: https://ai4scihub.com/starred?lang=en
 [about]: https://ai4scihub.com/about?lang=en
-[suggest]: https://github.com/zz11ss11zz/AI4SCINEWS/issues/new?template=source.yml
+[suggest]: https://github.com/zz11ss11zz/AI4SciHub/issues/new?template=source.yml
+[magazine]: https://ai4scihub.com/magazine?lang=en
+[conferences]: https://ai4scihub.com/conferences?lang=en
+[feedback]: https://ai4scihub.com/feedback?lang=en
+[paper]: https://ai4scihub.com/item/0badaf58-ab35-4d70-9b52-a1ae819738d9?lang=en

@@ -32,7 +32,7 @@
 
 做电池材料的分子动力学模拟，今天有哪些论文值得读？选机器学习力场时，哪个模型在关心的任务上表现更好？常用的科学软件最近发布了什么版本？
 
-AI4SCI 在中英文网站汇集论文、评测榜单和工具更新，面向材料、化学、医药、凝聚态物理及相关工业应用的研究者。你可以从一个研究问题出发，找到论文、模型或软件，再沿链接回到作者原文、评测榜单或官方公告。
+AI4SciHub 的中英文站点汇集论文、刊物报道、评测榜单和工具更新，面向材料、化学、医药、凝聚态物理及相关工业应用的研究者。你可以从一个研究问题出发，找到论文、模型或软件，再沿链接回到作者原文、评测榜单或官方公告。
 
 **[打开中文站][home] · [Open English site][english] · [浏览信源目录](SOURCES.md) · [推荐一个信源][suggest]**
 
@@ -40,14 +40,15 @@ AI4SCI 在中英文网站汇集论文、评测榜单和工具更新，面向材�
 
 [![AI4SCI 中文信息流，展示领域筛选、原始发表日期和论文卡片](assets/feed.png)][home]
 
-*中文站桌面截图，截于 2026 年 11 月 22 日。*
+*线上中文信息流，2026 年 12 月 5 日。*
 
 ## 从你的研究问题开始
 
 | 你现在想做什么 | 从这里开始 |
 | --- | --- |
 | 看今天有哪些论文值得细读 | [科研动态][home]，按领域和研究主题缩小范围 |
-| 补看上周错过的进展 | [科研周报][weekly]，选择周次，按天回顾 |
+| 看期刊如何报道一项进展 | [报道与观点][magazine]，按刊物筛选新闻、特写和评论，再读原文 |
+| 找领域内的会议 | [会议追踪][conferences]，按月查看活动，或沿 NeurIPS、AI4X、AI4Mat 系列查看当届日程和往届资料 |
 | 为模拟挑选机器学习力场 | [MLFF 榜单][mlff]，切换稳定性、结构优化、动力学或声子与热导等任务 |
 | 跟进常用软件或模型仓库 | [软件仓库追踪][software]，在「软件」和「仓库」之间切换，找到维护者的官方发布入口 |
 | 跟进企业科研进展 | [企业追踪][enterprise]，按公司或科研任务筛选材料、化学与药物研发动态 |
@@ -59,7 +60,11 @@ AI4SCI 在中英文网站汇集论文、评测榜单和工具更新，面向材�
 
 ### 读论文：从研究问题找到原文
 
-假设你关心分子模拟在药物递送中的应用。进入[科研动态][home]，从「医药」和「仿真」筛选入手。看到感兴趣的论文，先读中文摘要，判断模拟研究了什么对象、支持了什么结论，再通过原文链接核对方法与条件。想留到组会讨论，可以加入[收藏][starred]；收藏保存在当前浏览器。
+想看一个具体例子，可以打开[基于阿基米德镶嵌的剪纸负泊松比超材料片材][paper]。摘要介绍了剪纸片材的设计，关键词保留原文的 *auxeticity*、*kirigami*、*metamaterials* 和 *tessellations*；下方的「关注理由」解释这项工作为什么值得读。
+
+如果你关心分子模拟在药物递送中的应用，进入[科研动态][home]，从「医药」和「仿真」筛选入手。看到感兴趣的论文，先读中文摘要，判断模拟研究了什么对象、支持了什么结论，再通过原文链接核对方法与条件。想留到组会讨论，可以加入[收藏][starred]；收藏保存在当前浏览器。
+
+高级搜索可以组合期刊、研究方向和原始发表日。论文原文或同 DOI 的权威记录提供可核实的作者关键词时，信息流会在「关注理由」之前展示。
 
 站点按原始发表日整理研究动态。期刊论文依据作者原始摘要核验主题、实际使用的 AI 或仿真方法及主要结论。符合条件的开放获取论文还可补充全文导读。
 
@@ -67,7 +72,7 @@ AI4SCI 在中英文网站汇集论文、评测榜单和工具更新，面向材�
 
 在[机器学习力场榜单][mlff]中，Matbench 总榜提供综合表现。若你关心的是结构优化或热导，可以直接切换到对应任务。想比较模型规模时，点击「斩杀线」，横轴是可训练参数量，纵轴是 Matbench 的 CPS 综合分。沿阶梯查找，就能看到给定参数预算下表现最好的模型。
 
-页面保留来源榜单的顺序和入口。NIST CHIPS-FF 专项可单独查看；比较数值前，可以回到对应来源核对测试集、指标和模型版本。
+页面保留来源榜单的顺序和入口。NIST CHIPS-FF 和 MatCalc-Bench 各有独立入口。比较数值前，可以回到对应来源核对测试集、指标和模型版本。
 
 [![中文 MLFF 榜单，可按评测任务切换并打开模型来源](assets/mlff.png)][mlff]
 
@@ -77,11 +82,11 @@ AI4SCI 在中英文网站汇集论文、评测榜单和工具更新，面向材�
 
 ## 我们在跟踪哪些来源？
 
-[信源目录快照](SOURCES.md)记录了 **2026 年 11 月 10 日**核对的 **79 个期刊与会议来源、23 项科研软件、44 个代码仓库项目**。下表列出部分例子。各线上目录列出当前跟踪对象、官方链接及更新情况。
+截至 2026 年 12 月 5 日，[关于本站][about]列出 **167 个跟踪信源**，包括 83 个期刊与会议来源、54 个代码仓库、24 项科研软件和 6 个 Skill 项目。各线上目录提供最新名单与官方链接；[仓库内的信源快照](SOURCES.md)保留了 11 月 10 日的清单。
 
 | 类型 | 来源举例 | 去哪里看 |
 | --- | --- | --- |
-| 期刊与会议 | Physical Review Letters、Materials Today Physics、NeurIPS 论文集 | [期刊会议追踪][sources] |
+| 期刊与会议 | Physical Review Letters、Materials Today Physics、NeurIPS 论文集 | [期刊追踪][sources] · [会议追踪][conferences] |
 | 科研软件 | VASP、Quantum ESPRESSO、LAMMPS | [软件目录][software] |
 | 代码仓库 | MOOSE、FAIRChem、MatGL | [仓库目录][repos] |
 | 企业研发 | Google DeepMind、NVIDIA、Meta FAIR | [企业追踪][enterprise] |
@@ -91,12 +96,11 @@ AI4SCI 在中英文网站汇集论文、评测榜单和工具更新，面向材�
 
 ## 把你常用的信源推荐给大家
 
-如果你经常读一本专业期刊，或长期关注某个科研工具，欢迎先在[线上期刊会议目录][sources]、[软件仓库目录][software]或[信源目录快照](SOURCES.md)按名称或网址查重，再[提交信源推荐][suggest]。表单只需填三项：**官方链接、类别、值得持续关注的理由**。
+如果你经常读一本专业期刊，或长期关注某个科研工具，欢迎先在[期刊目录][sources]、[会议追踪][conferences]、[软件仓库目录][software]或[信源目录快照](SOURCES.md)按名称或网址查重，再[提交信源推荐][suggest]。表单只需填三项：**官方链接、类别、值得持续关注的理由**。
 
-理由可以具体到你的工作。例如：“我们用这个库做原子间势训练。它的 Release 会说明模型权重和 ASE 接口的兼容性，升级前需要核对。” 这样的背景有助于判断应该跟踪哪个入口、哪些更新值得报道。维护者会在原 Issue 记录核查结果，接入后补上网站入口。
+理由可以具体到你的工作。例如：“我们用这个库做原子间势训练。它的 Release 会说明模型权重和 ASE 接口的兼容性，升级前需要核对。” 这样的背景有助于判断应该跟踪哪个入口、哪些更新值得报道。需要纠正文献内容或提出功能建议时，可从[网站反馈页][feedback]进入 GitHub Issues，并附上相关页面链接。
 
 [home]: https://ai4scihub.com/?lang=zh
-[weekly]: https://ai4scihub.com/weekly?lang=zh
 [mlff]: https://ai4scihub.com/mlff?lang=zh
 [software]: https://ai4scihub.com/software?lang=zh
 [repos]: https://ai4scihub.com/software?lang=zh#repositories
@@ -104,7 +108,12 @@ AI4SCI 在中英文网站汇集论文、评测榜单和工具更新，面向材�
 [agents]: https://ai4scihub.com/agent4science?lang=zh
 [starred]: https://ai4scihub.com/starred?lang=zh
 [sources]: https://ai4scihub.com/sources?lang=zh
-[suggest]: https://github.com/zz11ss11zz/AI4SCINEWS/issues/new?template=source.yml
+[suggest]: https://github.com/zz11ss11zz/AI4SciHub/issues/new?template=source.yml
 [english]: https://ai4scihub.com/?lang=en
 [enterprise]: https://ai4scihub.com/enterprise?lang=zh
 [skills]: https://ai4scihub.com/skills?lang=zh
+[magazine]: https://ai4scihub.com/magazine?lang=zh
+[conferences]: https://ai4scihub.com/conferences?lang=zh
+[feedback]: https://ai4scihub.com/feedback?lang=zh
+[about]: https://ai4scihub.com/about?lang=zh
+[paper]: https://ai4scihub.com/item/0badaf58-ab35-4d70-9b52-a1ae819738d9?lang=zh
