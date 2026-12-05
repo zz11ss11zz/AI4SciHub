@@ -1,0 +1,23 @@
+name: 内容纠错
+description: 指出文章、数据或来源链接中需要核实的具体内容
+title: "[内容纠错] "
+body:
+  - type: textarea
+    id: article
+    attributes:
+      label: 相关条目
+      description: 请提供本站页面链接、条目编号或原文链接。
+    validations:
+      required: true
+  - type: textarea
+    id: correction
+    attributes:
+      label: 需要更正的内容
+      description: 请指出具体段落、数值或链接，说明建议如何更正。
+    validations:
+      required: true
+  - type: textarea
+    id: evidence
+    attributes:
+      label: 核对依据（选填）
+      description: 可以附 DOI、原文页码、图表编号或官方说明。
