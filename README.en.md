@@ -27,6 +27,21 @@ Use the site’s language switch to browse the same sections in English or Chine
 
 *English research feed, captured December 5, 2026.*
 
+## Which studies do we cover?
+
+Studies must directly address materials, chemistry, medicine, condensed matter physics or their industrial applications and use at least one method below. Reviews and perspectives must discuss how these methods are applied in those fields.
+
+| Method family | Methods we cover |
+| --- | --- |
+| **Simulation & Scientific Computing** | First-principles calculations, quantum chemistry, molecular dynamics, finite element methods and engineering simulation, and other scientific computing methods such as combinatorial optimization, statistical inference and numerical solvers. |
+| **Artificial Intelligence** | AI for Science (scientific discovery, prediction and studies of underlying mechanisms)<br>AI for Industry (industrial R&D, design and process optimization) |
+
+A study can carry several labels. For example, a molecular dynamics simulation using a machine-learned potential qualifies for both Molecular Dynamics and AI for Science.
+
+We exclude purely experimental studies, work limited to routine statistics or plotting, and articles that mention AI or simulation without using or discussing the methods.
+
+[Explore the methods and articles on AI4SciHub](https://ai4scihub.com/about?lang=en#scope)
+
 ## Explore AI4SCI
 
 | Section | What you can do |
