@@ -84,7 +84,9 @@ In the [Software tab][software], look for VASP, Quantum ESPRESSO, or LAMMPS to s
 
 ## Which sources does AI4SCI track?
 
-On December 5, 2026, the [About page][about] listed **167 tracked sources** across 83 journal and conference sources, 54 code repositories, 24 scientific software projects, and 6 research skill projects. Use the live directories for current listings. The [repository snapshot](SOURCES.md) preserves the November 10 list.
+**[AI4SCI v0.5.0](https://ai4scihub.com/changelog)** · Select the solid electrolyte benchmark on the [MLFF leaderboard][mlff] to compare model results and find the paper title and authors in the source notes. We also added release tracking for 10 research skill repositories and 7 open-source scientific tools.
+
+The [About page][about] lists the journals, conferences, software, repositories and skills we track today. The [source snapshot](SOURCES.md) preserves the November 10, 2026 list.
 
 | Type | Examples | Live directory |
 | --- | --- | --- |
